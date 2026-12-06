@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Converter .studio3 em SVG, DXF, PDF ou PNG – grátis, no navegador</title>
+<meta name="description" content="Abra arquivos .studio3 do Silhouette Studio sem a Business Edition: linhas de corte em SVG (Cricut, Inkscape) ou DXF (LightBurn, ScanNCut). Vários de uma vez, nada é enviado.">
+<link rel="canonical" href="https://arvtekearn.github.io/studio3-convert/pt/">
+<link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/studio3-convert/">
+<link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/studio3-convert/fr/">
+<link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/studio3-convert/de/">
+<link rel="alternate" hreflang="nl" href="https://arvtekearn.github.io/studio3-convert/nl/">
+<link rel="alternate" hreflang="es" href="https://arvtekearn.github.io/studio3-convert/es/">
+<link rel="alternate" hreflang="it" href="https://arvtekearn.github.io/studio3-convert/it/">
+<link rel="alternate" hreflang="pt" href="https://arvtekearn.github.io/studio3-convert/pt/">
+<link rel="alternate" hreflang="x-default" href="https://arvtekearn.github.io/studio3-convert/">
+<style>
+  :root { --fg:#1d1d1f; --bg:#fff; --mute:#666; --line:#ddd; --acc:#c0392b; --ok:#1e8449; --warn:#b9770e; --card:#f7f7f8; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#eee; --bg:#151517; --mute:#aaa; --line:#333; --acc:#ff6b5b; --card:#1f1f22; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.55 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color:var(--fg); background:var(--bg); }
+  main { max-width: 820px; margin: 0 auto; padding: 20px 18px 60px; }
+  header { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+  header nav a { margin-left: 8px; color: var(--mute); text-decoration: none; font-size: .9rem; }
+  header nav a[aria-current] { color: var(--fg); font-weight: 600; }
+  h1 { font-size: 1.6rem; line-height:1.25; margin: 18px 0 6px; }
+  h2 { font-size: 1.15rem; margin: 28px 0 8px; }
+  p.lead { color: var(--mute); margin-top: 0; }
+  #drop { border: 2px dashed var(--line); border-radius: 14px; padding: 28px 18px; text-align: center; margin: 18px 0 8px; }
+  #drop.over { border-color: var(--acc); }
+  .btn { display:inline-block; background: var(--acc); color:#fff; border:0; border-radius: 10px; padding: 9px 15px; cursor:pointer; margin: 4px; font: inherit; text-decoration:none; }
+  .btn.alt { background: transparent; color: var(--acc); border: 1px solid var(--acc); }
+  .small { font-size: .9rem; color: var(--mute); }
+  .file { border:1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin: 12px 0; background: var(--card); }
+  .file h3 { margin: 0 0 4px; font-size: 1rem; word-break: break-all; }
+  .pv { display:flex; gap: 10px; flex-wrap: wrap; margin: 8px 0; }
+  .pv figure { margin:0; flex: 1 1 240px; }
+  .pv figcaption { font-size: .8rem; color: var(--mute); }
+  .pv svg, .pv img { width: 100%; height: 240px; object-fit: contain; background:#fff; border:1px solid var(--line); border-radius: 8px; }
+  .err { color: var(--acc); } .warn { color: var(--warn); }
+  details { border-top: 1px solid var(--line); padding: 10px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  footer { margin-top: 40px; font-size: .85rem; color: var(--mute); }
+  #bar { display:none; align-items:center; gap: 10px; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <strong>studio3 → SVG · DXF</strong>
+    <nav><a href="../" hreflang="en">EN</a> <a href="../fr/" hreflang="fr">FR</a> <a href="../de/" hreflang="de">DE</a> <a href="../nl/" hreflang="nl">NL</a> <a href="../es/" hreflang="es">ES</a> <a href="../it/" hreflang="it">IT</a> <a href="../pt/" aria-current="page" hreflang="pt">PT</a></nav>
+  </header>
+  <h1>Silhouette .studio3 para SVG, DXF, PDF e PNG</h1>
+  <p class="lead">A Basic Edition gratuita só salva em .studio3. Solte seus arquivos aqui e receba as linhas de corte em SVG, DXF, PDF ou PNG, em tamanho real em milímetros. Tudo acontece no seu computador: nada é enviado.</p>
+  <div id="drop">
+    <p><strong>Solte aqui os arquivos .studio3</strong></p>
+    <p class="small">ou</p>
+    <label class="btn">Escolher arquivos<input id="pick" type="file" accept=".studio3,.studio" multiple hidden></label>
+  </div>
+  <p class="small"><label>Tamanho da página:
+    <select id="fit"><option value="page">página inteira (alinhada com a base de corte)</option><option value="content">recortada no desenho</option></select></label></p>
+  <div id="bar"><button id="all" class="btn">Baixar tudo (ZIP)</button></div>
+  <div id="files"></div>
+  <h2>Como funciona</h2>
+  <ol><li>Solte um ou mais arquivos .studio3 (ou clique em «Escolher arquivos»).</li><li>Confira a pré-visualização: as linhas vermelhas são o que você vai receber.</li><li>Baixe o SVG para Cricut Design Space, Inkscape, Illustrator ou Canva; o DXF para LightBurn, Brother CanvasWorkspace/ScanNCut, programas de laser e CNC; o PDF para imprimir ou abrir em qualquer lugar; o PNG (300 dpi) como imagem.</li></ol>
+  <h2>Perguntas</h2>
+  <details><summary>Por que o Silhouette Studio não exporta SVG?</summary><p>Salvar em SVG exige a Business Edition, paga. As edições Basic e Designer só salvam em .studio3. Esta página lê o arquivo diretamente.</p></details>
+  <details><summary>Meus arquivos são enviados?</summary><p>Não. A conversão acontece no seu navegador, em JavaScript. Depois de carregada, a página funciona até offline.</p></details>
+  <details><summary>O que é convertido?</summary><p>Todas as linhas de corte: formas, traços à mão livre, texto (como contornos de letras), formas dentro de grupos, em tamanho real e na posição certa da página. Não convertidos: cores, imagens de print &amp; cut, efeitos como perfurações ou relevo.</p></details>
+  <details><summary>SVG ou DXF?</summary><p>O SVG mantém as curvas exatas: para Cricut, Inkscape, Illustrator, Canva. O DXF usa polilinhas finas (0,01 mm): para LightBurn, Brother ScanNCut / CanvasWorkspace, xTool, laser e CNC. Ambos em milímetros.</p></details>
+  <details><summary>Posso converter desenhos comprados?</summary><p>Para uso próprio depende da licença que você comprou: algumas lojas proíbem outros formatos. Muitos designers também vendem o SVG diretamente.</p></details>
+  <details><summary>Quais versões funcionam?</summary><p>Arquivos salvos no Silhouette Studio 4 e 5 (começam com «silhouette05»). Arquivos .studio antigos: abra e salve de novo num Silhouette Studio recente antes.</p></details>
+  <footer><p>Grátis e de código aberto. Sem ligação com a Silhouette America; Silhouette Studio é marca deles. Leitor do formato: studio3svg (MIT). <a href="https://github.com/ArvtekEarn/studio3-convert">Código-fonte</a></p></footer>
+</main>
+<script>window.T = {"lang": "pt", "path": "pt/", "title": "Converter .studio3 em SVG, DXF, PDF ou PNG – grátis, no navegador", "desc": "Abra arquivos .studio3 do Silhouette Studio sem a Business Edition: linhas de corte em SVG (Cricut, Inkscape) ou DXF (LightBurn, ScanNCut). Vários de uma vez, nada é enviado.", "h1": "Silhouette .studio3 para SVG, DXF, PDF e PNG", "lead": "A Basic Edition gratuita só salva em .studio3. Solte seus arquivos aqui e receba as linhas de corte em SVG, DXF, PDF ou PNG, em tamanho real em milímetros. Tudo acontece no seu computador: nada é enviado.", "drop": "Solte aqui os arquivos .studio3", "pick": "Escolher arquivos", "or": "ou", "fit": "Tamanho da página", "fit_page": "página inteira (alinhada com a base de corte)", "fit_content": "recortada no desenho", "all": "Baixar tudo (ZIP)", "shapes": "formas", "page": "página", "err_old": "Este arquivo é de uma versão antiga do Silhouette Studio (antes da 4). Abra-o no Silhouette Studio, salve de novo e tente aqui outra vez.", "err_bad": "Não foi possível ler este arquivo. É mesmo um arquivo .studio3?", "warn_fx": "Efeitos como furos de perfuração são criados pelo Silhouette Studio na hora do corte e não estão no arquivo: não são convertidos.", "none": "Nenhuma linha de corte neste arquivo.", "preview_saved": "Pré-visualização salva pelo Silhouette Studio", "preview_ours": "Linhas de corte convertidas", "how_h": "Como funciona", "how_1": "Solte um ou mais arquivos .studio3 (ou clique em «Escolher arquivos»).", "how_2": "Confira a pré-visualização: as linhas vermelhas são o que você vai receber.", "how_3": "Baixe o SVG para Cricut Design Space, Inkscape, Illustrator ou Canva; o DXF para LightBurn, Brother CanvasWorkspace/ScanNCut, programas de laser e CNC; o PDF para imprimir ou abrir em qualquer lugar; o PNG (300 dpi) como imagem.", "faq_h": "Perguntas", "q1": "Por que o Silhouette Studio não exporta SVG?", "a1": "Salvar em SVG exige a Business Edition, paga. As edições Basic e Designer só salvam em .studio3. Esta página lê o arquivo diretamente.", "q2": "Meus arquivos são enviados?", "a2": "Não. A conversão acontece no seu navegador, em JavaScript. Depois de carregada, a página funciona até offline.", "q3": "O que é convertido?", "a3": "Todas as linhas de corte: formas, traços à mão livre, texto (como contornos de letras), formas dentro de grupos, em tamanho real e na posição certa da página. Não convertidos: cores, imagens de print & cut, efeitos como perfurações ou relevo.", "q4": "SVG ou DXF?", "a4": "O SVG mantém as curvas exatas: para Cricut, Inkscape, Illustrator, Canva. O DXF usa polilinhas finas (0,01 mm): para LightBurn, Brother ScanNCut / CanvasWorkspace, xTool, laser e CNC. Ambos em milímetros.", "q5": "Posso converter desenhos comprados?", "a5": "Para uso próprio depende da licença que você comprou: algumas lojas proíbem outros formatos. Muitos designers também vendem o SVG diretamente.", "q6": "Quais versões funcionam?", "a6": "Arquivos salvos no Silhouette Studio 4 e 5 (começam com «silhouette05»). Arquivos .studio antigos: abra e salve de novo num Silhouette Studio recente antes.", "foot": "Grátis e de código aberto. Sem ligação com a Silhouette America; Silhouette Studio é marca deles. Leitor do formato: studio3svg (MIT).", "src": "Código-fonte"};</script>
+<script type="module" src="../app.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Silhouette .studio3 para SVG, DXF, PDF e PNG", "url": "https://arvtekearn.github.io/studio3-convert/pt/", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "inLanguage": "pt", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "description": "Abra arquivos .studio3 do Silhouette Studio sem a Business Edition: linhas de corte em SVG (Cricut, Inkscape) ou DXF (LightBurn, ScanNCut). Vários de uma vez, nada é enviado."}</script>
+</body>
+</html>
