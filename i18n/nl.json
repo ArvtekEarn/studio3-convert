@@ -38,5 +38,6 @@
  "q6": "Welke versies werken?",
  "a6": "Bestanden opgeslagen met Silhouette Studio 4 en 5 (ze beginnen met “silhouette05”). Oudere .studio bestanden eerst openen en opnieuw opslaan in een recente Silhouette Studio.",
  "foot": "Gratis en open source. Niet verbonden aan Silhouette America; Silhouette Studio is hun merk. Formaatlezer: studio3svg (MIT).",
- "src": "Broncode"
+ "src": "Broncode",
+ "also": "Brother ScanNCut .fcm-bestanden? Gebruik onze FCM-converter."
 }

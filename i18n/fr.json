@@ -38,5 +38,6 @@
  "q6": "Quelles versions marchent ?",
  "a6": "Les fichiers enregistrés par Silhouette Studio 4 et 5 (ils commencent par « silhouette05 »). Pour les anciens fichiers .studio, ouvrez-les et réenregistrez-les d'abord dans un Silhouette Studio récent.",
  "foot": "Gratuit et open source. Sans lien avec Silhouette America ; Silhouette Studio est leur marque. Lecture du format par studio3svg (MIT).",
- "src": "Code source"
+ "src": "Code source",
+ "also": "Des fichiers Brother ScanNCut .fcm ? Utilisez notre convertisseur FCM."
 }

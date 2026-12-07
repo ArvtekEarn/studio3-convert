@@ -21,5 +21,6 @@
  "q5": "Posso converter desenhos comprados?", "a5": "Para uso próprio depende da licença que você comprou: algumas lojas proíbem outros formatos. Muitos designers também vendem o SVG diretamente.",
  "q6": "Quais versões funcionam?", "a6": "Arquivos salvos no Silhouette Studio 4 e 5 (começam com «silhouette05»). Arquivos .studio antigos: abra e salve de novo num Silhouette Studio recente antes.",
  "foot": "Grátis e de código aberto. Sem ligação com a Silhouette America; Silhouette Studio é marca deles. Leitor do formato: studio3svg (MIT).",
- "src": "Código-fonte"
+ "src": "Código-fonte",
+ "also": "Ficheiros Brother ScanNCut .fcm? Use o nosso conversor FCM."
 }

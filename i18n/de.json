@@ -38,5 +38,6 @@
  "q6": "Welche Versionen funktionieren?",
  "a6": "Dateien aus Silhouette Studio 4 und 5 (sie beginnen mit „silhouette05“). Ältere .studio Dateien zuerst in einem aktuellen Silhouette Studio öffnen und neu speichern.",
  "foot": "Kostenlos und Open Source. Keine Verbindung zu Silhouette America; Silhouette Studio ist deren Marke. Formatleser: studio3svg (MIT).",
- "src": "Quellcode"
+ "src": "Quellcode",
+ "also": "Brother-ScanNCut-.fcm-Dateien? Nutzen Sie unseren FCM-Konverter."
 }

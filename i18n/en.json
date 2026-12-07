@@ -38,5 +38,6 @@
  "q6": "Which versions work?",
  "a6": "Files saved by Silhouette Studio 4 and 5 (they start with “silhouette05”). Older .studio files: open and save again in a recent Silhouette Studio first.",
  "foot": "Free and open source. Not affiliated with Silhouette America. Silhouette Studio is their trademark. Format reader by studio3svg (MIT).",
- "src": "Source code"
+ "src": "Source code",
+ "also": "Brother ScanNCut .fcm files? Use our FCM converter."
 }
