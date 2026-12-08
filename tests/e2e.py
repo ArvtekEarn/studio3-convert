@@ -35,6 +35,12 @@ with sync_playwright() as p:
     assert 'width="296.926mm"' not in z.read('a4-poker-v3.svg').decode()  # cropped
     pg.goto(f'http://127.0.0.1:{port}/'); assert pg.locator('html').get_attribute('lang') == 'en'
     for l in ('de', 'nl', 'es', 'it', 'pt'): pg.goto(f'http://127.0.0.1:{port}/{l}/'); assert pg.locator('h1').inner_text()
+    # a guide page carries the same working converter widget
+    pg.goto(f'http://127.0.0.1:{port}/es/convertir-studio3-a-svg/'); assert pg.locator('html').get_attribute('lang') == 'es' and 'SVG' in pg.locator('h1').inner_text()
+    pg.set_input_files('#pick', fx[:1]); pg.wait_for_selector('.file svg')
+    with pg.expect_download() as d: pg.locator('.file a[download$=".svg"]').first.click()
+    assert open(d.value.path(), encoding='utf-8').read().lstrip().startswith(('<svg', '<?xml'))
+    pg.goto(f'http://127.0.0.1:{port}/'); assert pg.locator('footer nav.guides a').count() >= 6
     pg.set_viewport_size({'width': 390, 'height': 844}); pg.goto(f'http://127.0.0.1:{port}/fr/')
     pg.set_input_files('#pick', fx[:1]); pg.wait_for_selector('.file svg')
     pg.screenshot(path=os.path.join(here, '..', 'docs', 'screenshot-mobile-fr.png'), full_page=False)

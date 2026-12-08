@@ -8,4 +8,5 @@ for f in tests/fixtures/*.studio3 ${CORPUS:+$CORPUS/*.studio3}; do node tests/du
 python3 tests/check_dxf.py "$out"
 python3 tests/check_pdf.py "$out"
 python3 build.py >/dev/null
+python3 tests/seo_check.py
 python3 tests/e2e.py 2>&1 | grep -v '"GET '

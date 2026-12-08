@@ -33,6 +33,9 @@
   .err { color: var(--acc); } .warn { color: var(--warn); }
   details { border-top: 1px solid var(--line); padding: 10px 0; }
   summary { cursor: pointer; font-weight: 600; }
+  a.brand { color: inherit; text-decoration: none; }
+  nav.guides { line-height: 1.9; }
+  nav.guides a { color: var(--mute); }
   footer { margin-top: 40px; font-size: .85rem; color: var(--mute); }
   #bar { display:none; align-items:center; gap: 10px; flex-wrap: wrap; }
 </style>
@@ -40,7 +43,7 @@
 <body>
 <main>
   <header>
-    <strong>studio3 → SVG · DXF</strong>
+    <a class="brand" href="{{home_href}}"><strong>studio3 → SVG · DXF</strong></a>
     <nav>{{nav}}</nav>
   </header>
   <h1>{{h1}}</h1>
@@ -55,7 +58,7 @@
   <div id="bar"><button id="all" class="btn">{{all}}</button></div>
   <div id="files"></div>
   <h2>{{how_h}}</h2>
-  <ol><li>{{how_1}}</li><li>{{how_2}}</li><li>{{how_3}}</li></ol>
+  <ol>{{how_list}}</ol>
   <h2>{{faq_h}}</h2>
   <details><summary>{{q1}}</summary><p>{{a1}}</p></details>
   <details><summary>{{q2}}</summary><p>{{a2}}</p></details>
@@ -63,7 +66,7 @@
   <details><summary>{{q4}}</summary><p>{{a4}}</p></details>
   <details><summary>{{q5}}</summary><p>{{a5}}</p></details>
   <details><summary>{{q6}}</summary><p>{{a6}}</p></details>
-  <footer><p><a href="https://arvtekearn.github.io/fcm-convert/{{path}}">{{also}}</a></p><p>{{foot}} <a href="{{repo_url}}">{{src}}</a></p></footer>
+  <footer>{{guides}}<p><a href="https://arvtekearn.github.io/fcm-convert/{{home_path}}">{{also}}</a></p><p>{{foot}} <a href="{{repo_url}}">{{src}}</a></p></footer>
 </main>
 <script>window.T = {{strings}};</script>
 <script type="module" src="{{root}}app.js"></script>
