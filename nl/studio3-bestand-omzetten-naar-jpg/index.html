@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio3-bestand omzetten naar JPG – Silhouette Studio-ontwerp als afbeelding, gratis</title>
+<meta name="description" content="Zet een Silhouette Studio .studio3-bestand om naar een JPG van 300 dpi met de snijlijnen op een witte achtergrond. Gratis, in je browser, er wordt niets geüpload.">
+<link rel="canonical" href="https://arvtekearn.github.io/studio3-convert/nl/studio3-bestand-omzetten-naar-jpg/">
+<link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/studio3-convert/studio3-to-jpg/">
+<link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/studio3-convert/de/studio3-datei-in-jpg-umwandeln/">
+<link rel="alternate" hreflang="nl" href="https://arvtekearn.github.io/studio3-convert/nl/studio3-bestand-omzetten-naar-jpg/">
+<link rel="alternate" hreflang="es" href="https://arvtekearn.github.io/studio3-convert/es/convertir-studio3-a-jpg/">
+<link rel="alternate" hreflang="pt" href="https://arvtekearn.github.io/studio3-convert/pt/converter-studio3-para-jpg/">
+<link rel="alternate" hreflang="x-default" href="https://arvtekearn.github.io/studio3-convert/studio3-to-jpg/">
+<style>
+  :root { --fg:#1d1d1f; --bg:#fff; --mute:#666; --line:#ddd; --acc:#c0392b; --ok:#1e8449; --warn:#b9770e; --card:#f7f7f8; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#eee; --bg:#151517; --mute:#aaa; --line:#333; --acc:#ff6b5b; --card:#1f1f22; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.55 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color:var(--fg); background:var(--bg); }
+  main { max-width: 820px; margin: 0 auto; padding: 20px 18px 60px; }
+  header { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+  header nav a { margin-left: 8px; color: var(--mute); text-decoration: none; font-size: .9rem; }
+  header nav a[aria-current] { color: var(--fg); font-weight: 600; }
+  h1 { font-size: 1.6rem; line-height:1.25; margin: 18px 0 6px; }
+  h2 { font-size: 1.15rem; margin: 28px 0 8px; }
+  p.lead { color: var(--mute); margin-top: 0; }
+  #drop { border: 2px dashed var(--line); border-radius: 14px; padding: 28px 18px; text-align: center; margin: 18px 0 8px; }
+  #drop.over { border-color: var(--acc); }
+  .btn { display:inline-block; background: var(--acc); color:#fff; border:0; border-radius: 10px; padding: 9px 15px; cursor:pointer; margin: 4px; font: inherit; text-decoration:none; }
+  .btn.alt { background: transparent; color: var(--acc); border: 1px solid var(--acc); }
+  .small { font-size: .9rem; color: var(--mute); }
+  .file { border:1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin: 12px 0; background: var(--card); }
+  .file h3 { margin: 0 0 4px; font-size: 1rem; word-break: break-all; }
+  .pv { display:flex; gap: 10px; flex-wrap: wrap; margin: 8px 0; }
+  .pv figure { margin:0; flex: 1 1 240px; }
+  .pv figcaption { font-size: .8rem; color: var(--mute); }
+  .pv svg, .pv img { width: 100%; height: 240px; object-fit: contain; background:#fff; border:1px solid var(--line); border-radius: 8px; }
+  .err { color: var(--acc); } .warn { color: var(--warn); }
+  details { border-top: 1px solid var(--line); padding: 10px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  a.brand { color: inherit; text-decoration: none; }
+  nav.guides { line-height: 1.9; }
+  nav.guides a { color: var(--mute); }
+  footer { margin-top: 40px; font-size: .85rem; color: var(--mute); }
+  #bar { display:none; align-items:center; gap: 10px; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <a class="brand" href="../../nl/"><strong>studio3 → SVG · DXF</strong></a>
+    <nav><a href="../../studio3-to-jpg/" hreflang="en">EN</a> <a href="../../fr/" hreflang="fr">FR</a> <a href="../../de/studio3-datei-in-jpg-umwandeln/" hreflang="de">DE</a> <a href="../../nl/studio3-bestand-omzetten-naar-jpg/" aria-current="page" hreflang="nl">NL</a> <a href="../../es/convertir-studio3-a-jpg/" hreflang="es">ES</a> <a href="../../it/" hreflang="it">IT</a> <a href="../../pt/converter-studio3-para-jpg/" hreflang="pt">PT</a></nav>
+  </header>
+  <h1>Studio3-bestand omzetten naar JPG</h1>
+  <p class="lead">Een .studio3-ontwerp nodig als JPG, om te delen, in een document te zetten of in een groep te posten? Sleep het bestand hieronder: je ziet de snijlijnen naast de voorbeeldweergave die Silhouette Studio in het bestand opsloeg en downloadt ze als JPG van 300 dpi op een witte achtergrond.</p>
+  <div id="drop">
+    <p><strong>Sleep .studio3 bestanden hierheen</strong></p>
+    <p class="small">of</p>
+    <label class="btn">Bestanden kiezen<input id="pick" type="file" accept=".studio3,.studio" multiple hidden></label>
+  </div>
+  <p class="small"><label>Paginagrootte:
+    <select id="fit"><option value="page">hele pagina (past op de snijmat)</option><option value="content">bijgesneden tot het ontwerp</option></select></label></p>
+  <div id="bar"><button id="all" class="btn">Alles downloaden (ZIP)</button></div>
+  <div id="files"></div>
+  <h2>Zo zet je een .studio3-bestand om naar JPG</h2>
+  <ol><li>Sleep het .studio3-bestand in het vak hierboven (meerdere tegelijk kan ook).</li><li>Controleer het voorbeeld: de rode lijnen komen in de afbeelding.</li><li>Klik op JPG. De afbeelding heeft de echte maat van het ontwerp op 300 dpi, met een witte achtergrond, en wordt op de juiste maat afgedrukt.</li><li>Transparante achtergrond nodig? Neem PNG. Om op een andere machine te snijden neem je SVG of DXF: een JPG toont alleen de lijnen.</li></ol>
+  <h2>Vragen</h2>
+  <details><summary>Waarom kan Silhouette Studio geen SVG exporteren?</summary><p>Opslaan als SVG kan alleen met de betaalde Business Edition. Basic en Designer Edition bewaren alleen .studio3. Deze pagina leest het bestand rechtstreeks.</p></details>
+  <details><summary>Worden mijn bestanden geüpload?</summary><p>Nee. Het omzetten gebeurt in je browser met JavaScript. Eenmaal geladen werkt de pagina ook offline.</p></details>
+  <details><summary>Wat wordt omgezet?</summary><p>Alle snijlijnen: vormen, uit de vrije hand getekende lijnen, tekst (als letteromtrekken), vormen in groepen, op ware grootte en op hun plaats op de pagina. Niet omgezet: kleuren, print-and-cut-afbeeldingen, effecten zoals ponsgaatjes of embossing.</p></details>
+  <details><summary>SVG of DXF?</summary><p>SVG houdt de exacte curves: voor Cricut, Inkscape, Illustrator, Canva. DXF gebruikt fijne polylijnen (0,01 mm): voor LightBurn, Brother ScanNCut / CanvasWorkspace, xTool, laser en CNC. Beide in millimeter.</p></details>
+  <details><summary>Mag ik gekochte ontwerpen omzetten?</summary><p>Voor eigen gebruik hangt dat af van de licentie die je kocht: sommige winkels verbieden andere formaten. Veel ontwerpers verkopen ook rechtstreeks de SVG.</p></details>
+  <details><summary>Welke versies werken?</summary><p>Bestanden opgeslagen met Silhouette Studio 4 en 5 (ze beginnen met “silhouette05”). Oudere .studio bestanden eerst openen en opnieuw opslaan in een recente Silhouette Studio.</p></details>
+  <footer><nav class="guides" aria-label="Handleidingen"><strong>Handleidingen:</strong> <a href="../../nl/">studio3-converter (alle formaten)</a> · <a href="../../nl/studio3-naar-svg/">Studio3-bestand omzetten naar SVG</a> · <a href="../../nl/studio3-bestand-omzetten-naar-jpg/" aria-current="page">Studio3-bestand omzetten naar JPG</a></nav><p><a href="https://arvtekearn.github.io/fcm-convert/nl/">Brother ScanNCut .fcm-bestanden? Gebruik onze FCM-converter.</a></p><p>Gratis en open source. Niet verbonden aan Silhouette America; Silhouette Studio is hun merk. Formaatlezer: studio3svg (MIT). <a href="https://github.com/ArvtekEarn/studio3-convert">Broncode</a></p></footer>
+</main>
+<script>window.T = {"lang": "nl", "path": "nl/studio3-bestand-omzetten-naar-jpg/", "title": "Studio3-bestand omzetten naar JPG – Silhouette Studio-ontwerp als afbeelding, gratis", "desc": "Zet een Silhouette Studio .studio3-bestand om naar een JPG van 300 dpi met de snijlijnen op een witte achtergrond. Gratis, in je browser, er wordt niets geüpload.", "h1": "Studio3-bestand omzetten naar JPG", "lead": "Een .studio3-ontwerp nodig als JPG, om te delen, in een document te zetten of in een groep te posten? Sleep het bestand hieronder: je ziet de snijlijnen naast de voorbeeldweergave die Silhouette Studio in het bestand opsloeg en downloadt ze als JPG van 300 dpi op een witte achtergrond.", "drop": "Sleep .studio3 bestanden hierheen", "pick": "Bestanden kiezen", "or": "of", "fit": "Paginagrootte", "fit_page": "hele pagina (past op de snijmat)", "fit_content": "bijgesneden tot het ontwerp", "all": "Alles downloaden (ZIP)", "shapes": "vormen", "page": "pagina", "err_old": "Dit bestand komt uit een oudere Silhouette Studio (vóór versie 4). Open het in Silhouette Studio, sla het opnieuw op en probeer het dan hier.", "err_bad": "Dit bestand kan niet gelezen worden. Is het echt een .studio3 bestand?", "warn_fx": "Effecten zoals ponsgaatjes maakt Silhouette Studio pas bij het snijden; ze staan niet in het bestand en worden niet omgezet.", "none": "Geen snijlijnen gevonden in dit bestand.", "preview_saved": "Voorbeeld opgeslagen door Silhouette Studio", "preview_ours": "Omgezette snijlijnen", "how_h": "Zo zet je een .studio3-bestand om naar JPG", "how_1": "Sleep een of meer .studio3 bestanden hierheen (of klik op “Bestanden kiezen”).", "how_2": "Controleer het voorbeeld: de rode lijnen krijg je.", "how_3": "Download SVG voor Cricut Design Space, Inkscape, Illustrator of Canva; DXF voor LightBurn, Brother CanvasWorkspace/ScanNCut, laser- en CNC-software; PDF om af te drukken of overal te openen; PNG (300 dpi, transparant) of JPG (300 dpi, witte achtergrond) als afbeelding.", "faq_h": "Vragen", "q1": "Waarom kan Silhouette Studio geen SVG exporteren?", "a1": "Opslaan als SVG kan alleen met de betaalde Business Edition. Basic en Designer Edition bewaren alleen .studio3. Deze pagina leest het bestand rechtstreeks.", "q2": "Worden mijn bestanden geüpload?", "a2": "Nee. Het omzetten gebeurt in je browser met JavaScript. Eenmaal geladen werkt de pagina ook offline.", "q3": "Wat wordt omgezet?", "a3": "Alle snijlijnen: vormen, uit de vrije hand getekende lijnen, tekst (als letteromtrekken), vormen in groepen, op ware grootte en op hun plaats op de pagina. Niet omgezet: kleuren, print-and-cut-afbeeldingen, effecten zoals ponsgaatjes of embossing.", "q4": "SVG of DXF?", "a4": "SVG houdt de exacte curves: voor Cricut, Inkscape, Illustrator, Canva. DXF gebruikt fijne polylijnen (0,01 mm): voor LightBurn, Brother ScanNCut / CanvasWorkspace, xTool, laser en CNC. Beide in millimeter.", "q5": "Mag ik gekochte ontwerpen omzetten?", "a5": "Voor eigen gebruik hangt dat af van de licentie die je kocht: sommige winkels verbieden andere formaten. Veel ontwerpers verkopen ook rechtstreeks de SVG.", "q6": "Welke versies werken?", "a6": "Bestanden opgeslagen met Silhouette Studio 4 en 5 (ze beginnen met “silhouette05”). Oudere .studio bestanden eerst openen en opnieuw opslaan in een recente Silhouette Studio.", "foot": "Gratis en open source. Niet verbonden aan Silhouette America; Silhouette Studio is hun merk. Formaatlezer: studio3svg (MIT).", "src": "Broncode", "also": "Brother ScanNCut .fcm-bestanden? Gebruik onze FCM-converter.", "home_path": "nl/"};</script>
+<script type="module" src="../../app.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Studio3-bestand omzetten naar JPG", "url": "https://arvtekearn.github.io/studio3-convert/nl/studio3-bestand-omzetten-naar-jpg/", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "inLanguage": "nl", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "description": "Zet een Silhouette Studio .studio3-bestand om naar een JPG van 300 dpi met de snijlijnen op een witte achtergrond. Gratis, in je browser, er wordt niets geüpload."}</script>
+</body>
+</html>
