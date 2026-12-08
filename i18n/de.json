@@ -39,5 +39,7 @@
  "a6": "Dateien aus Silhouette Studio 4 und 5 (sie beginnen mit „silhouette05“). Ältere .studio Dateien zuerst in einem aktuellen Silhouette Studio öffnen und neu speichern.",
  "foot": "Kostenlos und Open Source. Keine Verbindung zu Silhouette America; Silhouette Studio ist deren Marke. Formatleser: studio3svg (MIT).",
  "src": "Quellcode",
- "also": "Brother-ScanNCut-.fcm-Dateien? Nutzen Sie unseren FCM-Konverter."
+ "also": "Brother-ScanNCut-.fcm-Dateien? Nutzen Sie unseren FCM-Konverter.",
+ "also_slt": "Schreiben mit Cricut, Silhouette oder Laser? Generator für einlinige Schrift",
+ "also_slt_href": "de/"
 }

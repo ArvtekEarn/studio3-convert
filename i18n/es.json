@@ -39,5 +39,7 @@
  "a6": "Archivos guardados con Silhouette Studio 4 y 5 (empiezan por «silhouette05»). Los archivos .studio antiguos, ábrelos y guárdalos antes en un Silhouette Studio reciente.",
  "foot": "Gratis y de código abierto. Sin relación con Silhouette America; Silhouette Studio es su marca. Lector del formato: studio3svg (MIT).",
  "src": "Código fuente",
- "also": "¿Archivos Brother ScanNCut .fcm? Usa nuestro conversor FCM."
+ "also": "¿Archivos Brother ScanNCut .fcm? Usa nuestro conversor FCM.",
+ "also_slt": "¿Escribir con Cricut, Silhouette o láser? Generador de fuentes de una sola línea",
+ "also_slt_href": "es/"
 }
