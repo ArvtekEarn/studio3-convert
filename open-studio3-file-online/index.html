@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open a .studio3 file online – view Silhouette files without the software</title>
+<meta name="description" content="View a Silhouette Studio .studio3 file in your browser without installing Silhouette Studio: see the cut lines and the saved preview, then save SVG, DXF, PDF or PNG. Free.">
+<link rel="canonical" href="https://arvtekearn.github.io/studio3-convert/open-studio3-file-online/">
+<link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/studio3-convert/open-studio3-file-online/">
+<link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/studio3-convert/fr/ouvrir-fichier-studio3/">
+<link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/studio3-convert/de/studio3-datei-oeffnen/">
+<link rel="alternate" hreflang="it" href="https://arvtekearn.github.io/studio3-convert/it/aprire-file-studio3/">
+<link rel="alternate" hreflang="x-default" href="https://arvtekearn.github.io/studio3-convert/open-studio3-file-online/">
+<style>
+  :root { --fg:#1d1d1f; --bg:#fff; --mute:#666; --line:#ddd; --acc:#c0392b; --ok:#1e8449; --warn:#b9770e; --card:#f7f7f8; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#eee; --bg:#151517; --mute:#aaa; --line:#333; --acc:#ff6b5b; --card:#1f1f22; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.55 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color:var(--fg); background:var(--bg); }
+  main { max-width: 820px; margin: 0 auto; padding: 20px 18px 60px; }
+  header { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+  header nav a { margin-left: 8px; color: var(--mute); text-decoration: none; font-size: .9rem; }
+  header nav a[aria-current] { color: var(--fg); font-weight: 600; }
+  h1 { font-size: 1.6rem; line-height:1.25; margin: 18px 0 6px; }
+  h2 { font-size: 1.15rem; margin: 28px 0 8px; }
+  p.lead { color: var(--mute); margin-top: 0; }
+  #drop { border: 2px dashed var(--line); border-radius: 14px; padding: 28px 18px; text-align: center; margin: 18px 0 8px; }
+  #drop.over { border-color: var(--acc); }
+  .btn { display:inline-block; background: var(--acc); color:#fff; border:0; border-radius: 10px; padding: 9px 15px; cursor:pointer; margin: 4px; font: inherit; text-decoration:none; }
+  .btn.alt { background: transparent; color: var(--acc); border: 1px solid var(--acc); }
+  .small { font-size: .9rem; color: var(--mute); }
+  .file { border:1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin: 12px 0; background: var(--card); }
+  .file h3 { margin: 0 0 4px; font-size: 1rem; word-break: break-all; }
+  .pv { display:flex; gap: 10px; flex-wrap: wrap; margin: 8px 0; }
+  .pv figure { margin:0; flex: 1 1 240px; }
+  .pv figcaption { font-size: .8rem; color: var(--mute); }
+  .pv svg, .pv img { width: 100%; height: 240px; object-fit: contain; background:#fff; border:1px solid var(--line); border-radius: 8px; }
+  .err { color: var(--acc); } .warn { color: var(--warn); }
+  details { border-top: 1px solid var(--line); padding: 10px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  a.brand { color: inherit; text-decoration: none; }
+  nav.guides { line-height: 1.9; }
+  nav.guides a { color: var(--mute); }
+  footer { margin-top: 40px; font-size: .85rem; color: var(--mute); }
+  #bar { display:none; align-items:center; gap: 10px; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <a class="brand" href="../"><strong>studio3 → SVG · DXF</strong></a>
+    <nav><a href="../open-studio3-file-online/" aria-current="page" hreflang="en">EN</a> <a href="../fr/ouvrir-fichier-studio3/" hreflang="fr">FR</a> <a href="../de/studio3-datei-oeffnen/" hreflang="de">DE</a> <a href="../nl/" hreflang="nl">NL</a> <a href="../es/" hreflang="es">ES</a> <a href="../it/aprire-file-studio3/" hreflang="it">IT</a> <a href="../pt/" hreflang="pt">PT</a></nav>
+  </header>
+  <h1>Open a .studio3 file online</h1>
+  <p class="lead">A .studio3 file is Silhouette Studio’s own format, and only Silhouette Studio opens it. Drop it below to see its cut lines and the preview saved in the file, on any computer, without installing anything.</p>
+  <div id="drop">
+    <p><strong>Drop .studio3 files here</strong></p>
+    <p class="small">or</p>
+    <label class="btn">Choose files<input id="pick" type="file" accept=".studio3,.studio" multiple hidden></label>
+  </div>
+  <p class="small"><label>Page size:
+    <select id="fit"><option value="page">whole page (lines up with the mat)</option><option value="content">cropped to the design</option></select></label></p>
+  <div id="bar"><button id="all" class="btn">Download all (ZIP)</button></div>
+  <div id="files"></div>
+  <h2>How to open a .studio3 file in your browser</h2>
+  <ol><li>Drop the .studio3 file in the box above.</li><li>You see the preview Silhouette Studio stored in the file and the cut lines in red, with the page size and number of shapes.</li><li>To use it elsewhere, download SVG (Cricut, Inkscape, Canva), DXF (LightBurn, ScanNCut, laser) or PDF (print).</li><li>Files from Silhouette Studio 4 and 5 work; older .studio files must be saved again in a recent Silhouette Studio first.</li></ol>
+  <h2>Questions</h2>
+  <details><summary>Why can&#x27;t Silhouette Studio export SVG?</summary><p>Saving as SVG needs the paid Business Edition. Basic and Designer Edition only save .studio3. This page reads the file directly instead.</p></details>
+  <details><summary>Are my files uploaded?</summary><p>No. The conversion runs in your browser with JavaScript. The page works offline once loaded.</p></details>
+  <details><summary>What is converted?</summary><p>Every cut line: shapes, drawn lines, text (as letter outlines), shapes inside groups, at their real size and position on the page. Not converted: colours, print-and-cut images, effects like puncher holes or emboss.</p></details>
+  <details><summary>SVG or DXF?</summary><p>SVG keeps the exact curves: use it for Cricut, Inkscape, Illustrator, Canva. DXF uses fine polylines (0.01 mm): use it for LightBurn, Brother ScanNCut / CanvasWorkspace, xTool, laser and CNC programs. Both are in millimetres.</p></details>
+  <details><summary>Can I convert designs I bought?</summary><p>Converting for your own use is up to the licence you bought: some shops forbid other formats. Many designers also sell the SVG directly.</p></details>
+  <details><summary>Which versions work?</summary><p>Files saved by Silhouette Studio 4 and 5 (they start with “silhouette05”). Older .studio files: open and save again in a recent Silhouette Studio first.</p></details>
+  <footer><nav class="guides" aria-label="Guides"><strong>Guides:</strong> <a href="../">studio3 converter (all formats)</a> · <a href="../studio3-to-svg/">Convert .studio3 to SVG</a> · <a href="../studio3-to-pdf/">Convert .studio3 to PDF</a> · <a href="../studio3-to-png/">Convert .studio3 to PNG</a> · <a href="../studio3-to-dxf/">Convert .studio3 to DXF</a> · <a href="../studio3-to-cricut/">Open a Silhouette .studio3 file in Cricut Design Space</a> · <a href="../open-studio3-file-online/" aria-current="page">Open a .studio3 file online</a></nav><p><a href="https://arvtekearn.github.io/fcm-convert/">Brother ScanNCut .fcm files? Use our FCM converter.</a></p><p>Free and open source. Not affiliated with Silhouette America. Silhouette Studio is their trademark. Format reader by studio3svg (MIT). <a href="https://github.com/ArvtekEarn/studio3-convert">Source code</a></p></footer>
+</main>
+<script>window.T = {"lang": "en", "path": "open-studio3-file-online/", "title": "Open a .studio3 file online – view Silhouette files without the software", "desc": "View a Silhouette Studio .studio3 file in your browser without installing Silhouette Studio: see the cut lines and the saved preview, then save SVG, DXF, PDF or PNG. Free.", "h1": "Open a .studio3 file online", "lead": "A .studio3 file is Silhouette Studio’s own format, and only Silhouette Studio opens it. Drop it below to see its cut lines and the preview saved in the file, on any computer, without installing anything.", "drop": "Drop .studio3 files here", "pick": "Choose files", "or": "or", "fit": "Page size", "fit_page": "whole page (lines up with the mat)", "fit_content": "cropped to the design", "all": "Download all (ZIP)", "shapes": "shapes", "page": "page", "err_old": "This file is from an older Silhouette Studio (before version 4). Open it in Silhouette Studio and save it again, then try here.", "err_bad": "Could not read this file. Is it really a .studio3 file?", "warn_fx": "Effects such as puncher holes are made by Silhouette Studio when cutting and are not in the file: they are not converted.", "none": "No cut lines found in this file.", "preview_saved": "Preview saved by Silhouette Studio", "preview_ours": "Converted cut lines", "how_h": "How to open a .studio3 file in your browser", "how_1": "Drop one or more .studio3 files (or click “Choose files”).", "how_2": "Check the preview: the red lines are what you get.", "how_3": "Download SVG for Cricut Design Space, Inkscape, Illustrator or Canva; DXF for LightBurn, Brother CanvasWorkspace/ScanNCut, laser and CNC software; PDF to print or open anywhere; PNG (300 dpi) as an image.", "faq_h": "Questions", "q1": "Why can't Silhouette Studio export SVG?", "a1": "Saving as SVG needs the paid Business Edition. Basic and Designer Edition only save .studio3. This page reads the file directly instead.", "q2": "Are my files uploaded?", "a2": "No. The conversion runs in your browser with JavaScript. The page works offline once loaded.", "q3": "What is converted?", "a3": "Every cut line: shapes, drawn lines, text (as letter outlines), shapes inside groups, at their real size and position on the page. Not converted: colours, print-and-cut images, effects like puncher holes or emboss.", "q4": "SVG or DXF?", "a4": "SVG keeps the exact curves: use it for Cricut, Inkscape, Illustrator, Canva. DXF uses fine polylines (0.01 mm): use it for LightBurn, Brother ScanNCut / CanvasWorkspace, xTool, laser and CNC programs. Both are in millimetres.", "q5": "Can I convert designs I bought?", "a5": "Converting for your own use is up to the licence you bought: some shops forbid other formats. Many designers also sell the SVG directly.", "q6": "Which versions work?", "a6": "Files saved by Silhouette Studio 4 and 5 (they start with “silhouette05”). Older .studio files: open and save again in a recent Silhouette Studio first.", "foot": "Free and open source. Not affiliated with Silhouette America. Silhouette Studio is their trademark. Format reader by studio3svg (MIT).", "src": "Source code", "also": "Brother ScanNCut .fcm files? Use our FCM converter.", "home_path": ""};</script>
+<script type="module" src="../app.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Open a .studio3 file online", "url": "https://arvtekearn.github.io/studio3-convert/open-studio3-file-online/", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "description": "View a Silhouette Studio .studio3 file in your browser without installing Silhouette Studio: see the cut lines and the saved preview, then save SVG, DXF, PDF or PNG. Free."}</script>
+</body>
+</html>
