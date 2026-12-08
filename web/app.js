@@ -3,6 +3,7 @@ import { toSvg, bounds } from './lib/svg.js';
 import { toPdf } from './lib/pdf.js';
 import { toDxf } from './lib/dxf.js';
 import { writeZip } from './lib/zip.js';
+import { rasterSize, setJpegDpi, setPngDpi } from './lib/raster.js';
 
 const T = window.T;
 const $ = (id) => document.getElementById(id);
@@ -18,17 +19,23 @@ function box(doc, fit) {
   return { minX: b.minX - 1, minY: b.minY - 1, maxX: b.maxX + 1, maxY: b.maxY + 1 };
 }
 
-// PNG at 300 dpi, transparent background, from the SVG.
-async function toPng(svg) {
+// PNG (transparent) or JPG (white background) at 300 dpi, max 8000 px, from the SVG; the resolution is written
+// into the file so it prints at the real size of the design.
+async function toImage(svg, type) {
   const w = +svg.match(/width="([\d.]+)mm"/)[1], h = +svg.match(/height="([\d.]+)mm"/)[1];
-  const scale = Math.min(300 / 25.4, 8000 / Math.max(w, h));
+  const { width, height, dpi } = rasterSize(w, h);
   const img = new Image();
   img.src = url(svg.replace(/stroke-width="[\d.]+"/, 'stroke-width="0.35"'), 'image/svg+xml');
   await img.decode();
   const c = document.createElement('canvas');
-  c.width = Math.round(w * scale); c.height = Math.round(h * scale);
-  c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
-  return new Promise((res) => c.toBlob(res, 'image/png'));
+  c.width = width; c.height = height;
+  const g = c.getContext('2d');
+  if (type === 'jpg') { g.fillStyle = '#fff'; g.fillRect(0, 0, width, height); }
+  g.drawImage(img, 0, 0, width, height);
+  const mime = type === 'jpg' ? 'image/jpeg' : 'image/png';
+  const blob = await new Promise((res) => c.toBlob(res, mime, 0.92));
+  const bytes = new Uint8Array(await blob.arrayBuffer());
+  return new Blob([type === 'jpg' ? setJpegDpi(bytes, dpi) : setPngDpi(bytes, dpi)], { type: mime });
 }
 
 export function convert(name, bytes, fit) {
@@ -76,10 +83,11 @@ function render() {
         <a class="btn" download="${esc(r.base)}.svg" href="${url(r.svg, 'image/svg+xml')}">SVG</a>
         <a class="btn alt" download="${esc(r.base)}.dxf" href="${url(r.dxf, 'application/dxf')}">DXF</a>
         <a class="btn alt" download="${esc(r.base)}.pdf" href="${url(r.pdf, 'application/pdf')}">PDF</a>
-        <button class="btn alt png">PNG</button>`;
-      div.querySelector('.png').addEventListener('click', async () => {
+        <button class="btn alt png">PNG</button>
+        <button class="btn alt jpg">JPG</button>`;
+      for (const type of ['png', 'jpg']) div.querySelector(`.${type}`).addEventListener('click', async () => {
         const a = document.createElement('a');
-        a.href = URL.createObjectURL(await toPng(r.svg)); a.download = `${r.base}.png`; a.click();
+        a.href = URL.createObjectURL(await toImage(r.svg, type)); a.download = `${r.base}.${type}`; a.click();
       });
     }
     box.appendChild(div);

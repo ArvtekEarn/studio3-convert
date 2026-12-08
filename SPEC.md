@@ -1,7 +1,7 @@
 # studio3-convert (Lab #39, small bet; his GO 6 Dec 2026 22:38)
 
 ## What
-Static page: .studio3 → SVG / DXF / PDF / PNG, batch ZIP, in 7 languages, in the browser.
+Static page: .studio3 → SVG / DXF / PDF / PNG / JPG, batch ZIP, in 7 languages, in the browser.
 
 ## Why (evidence, 6 Dec 2026)
 - Silhouette: 5M+ users (vendor). Basic (free) saves only .studio3; SVG export needs Business Edition
@@ -17,7 +17,7 @@ Static page: .studio3 → SVG / DXF / PDF / PNG, batch ZIP, in 7 languages, in t
 - lib/studio3.js, lib/svg.js vendored (MIT); lib/dxf.js, lib/pdf.js ours; lib/zip.js from photo-dates-back.
 - Checked on 197 public .studio3 files (Alan-Cha/silhouette-card-maker @0da09b7): all parse; every DXF passes ezdxf
   audit with polyline count = subpath count and extents = exact Bézier bounds ±0.02 mm; every PDF has the right page
-  size, one path per subpath and bounds ±0.05 mm (PyMuPDF). Chromium e2e: FR page, 3 files + an old one, SVG/DXF/PDF/PNG/ZIP.
+  size, one path per subpath and bounds ±0.05 mm (PyMuPDF). Chromium e2e: FR page, 3 files + an old one, SVG/DXF/PDF/PNG/JPG/ZIP.
 
 ## Out
 Colours, layers, print & cut images, effects (puncher, emboss), old `silhouette04` files, writing .studio3.

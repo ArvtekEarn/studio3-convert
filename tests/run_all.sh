@@ -3,6 +3,7 @@
 # ezdxf and PDF with PyMuPDF, then the browser test. Needs node, python3 with ezdxf, pymupdf, playwright.
 set -e
 cd "$(dirname "$0")/.."
+node --test tests/ >/dev/null && echo "unit ok"
 out=$(mktemp -d)
 for f in tests/fixtures/*.studio3 ${CORPUS:+$CORPUS/*.studio3}; do node tests/dump.mjs "$f" "$out"; done
 python3 tests/check_dxf.py "$out"

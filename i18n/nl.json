@@ -23,7 +23,7 @@
  "how_h": "Zo werkt het",
  "how_1": "Sleep een of meer .studio3 bestanden hierheen (of klik op “Bestanden kiezen”).",
  "how_2": "Controleer het voorbeeld: de rode lijnen krijg je.",
- "how_3": "Download SVG voor Cricut Design Space, Inkscape, Illustrator of Canva; DXF voor LightBurn, Brother CanvasWorkspace/ScanNCut, laser- en CNC-software; PDF om af te drukken of overal te openen; PNG (300 dpi) als afbeelding.",
+ "how_3": "Download SVG voor Cricut Design Space, Inkscape, Illustrator of Canva; DXF voor LightBurn, Brother CanvasWorkspace/ScanNCut, laser- en CNC-software; PDF om af te drukken of overal te openen; PNG (300 dpi, transparant) of JPG (300 dpi, witte achtergrond) als afbeelding.",
  "faq_h": "Vragen",
  "q1": "Waarom kan Silhouette Studio geen SVG exporteren?",
  "a1": "Opslaan als SVG kan alleen met de betaalde Business Edition. Basic en Designer Edition bewaren alleen .studio3. Deze pagina leest het bestand rechtstreeks.",

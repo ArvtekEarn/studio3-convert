@@ -12,7 +12,7 @@
  "warn_fx": "Efeitos como furos de perfuração são criados pelo Silhouette Studio na hora do corte e não estão no arquivo: não são convertidos.",
  "none": "Nenhuma linha de corte neste arquivo.",
  "preview_saved": "Pré-visualização salva pelo Silhouette Studio", "preview_ours": "Linhas de corte convertidas",
- "how_h": "Como funciona", "how_1": "Solte um ou mais arquivos .studio3 (ou clique em «Escolher arquivos»).", "how_2": "Confira a pré-visualização: as linhas vermelhas são o que você vai receber.", "how_3": "Baixe o SVG para Cricut Design Space, Inkscape, Illustrator ou Canva; o DXF para LightBurn, Brother CanvasWorkspace/ScanNCut, programas de laser e CNC; o PDF para imprimir ou abrir em qualquer lugar; o PNG (300 dpi) como imagem.",
+ "how_h": "Como funciona", "how_1": "Solte um ou mais arquivos .studio3 (ou clique em «Escolher arquivos»).", "how_2": "Confira a pré-visualização: as linhas vermelhas são o que você vai receber.", "how_3": "Baixe o SVG para Cricut Design Space, Inkscape, Illustrator ou Canva; o DXF para LightBurn, Brother CanvasWorkspace/ScanNCut, programas de laser e CNC; o PDF para imprimir ou abrir em qualquer lugar; o PNG (300 dpi, transparente) ou JPG (300 dpi, fundo branco) como imagem.",
  "faq_h": "Perguntas",
  "q1": "Por que o Silhouette Studio não exporta SVG?", "a1": "Salvar em SVG exige a Business Edition, paga. As edições Basic e Designer só salvam em .studio3. Esta página lê o arquivo diretamente.",
  "q2": "Meus arquivos são enviados?", "a2": "Não. A conversão acontece no seu navegador, em JavaScript. Depois de carregada, a página funciona até offline.",

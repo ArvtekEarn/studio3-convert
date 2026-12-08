@@ -23,7 +23,7 @@
  "how_h": "So geht's",
  "how_1": "Eine oder mehrere .studio3 Dateien ablegen (oder „Dateien auswählen“ klicken).",
  "how_2": "Vorschau prüfen: die roten Linien sind das Ergebnis.",
- "how_3": "SVG für Cricut Design Space, Inkscape, Illustrator oder Canva herunterladen; DXF für LightBurn, Brother CanvasWorkspace/ScanNCut, Laser- und CNC-Software; PDF zum Drucken oder überall Öffnen; PNG (300 dpi) als Bild.",
+ "how_3": "SVG für Cricut Design Space, Inkscape, Illustrator oder Canva herunterladen; DXF für LightBurn, Brother CanvasWorkspace/ScanNCut, Laser- und CNC-Software; PDF zum Drucken oder überall Öffnen; PNG (300 dpi, transparent) oder JPG (300 dpi, weißer Hintergrund) als Bild.",
  "faq_h": "Fragen",
  "q1": "Warum exportiert Silhouette Studio kein SVG?",
  "a1": "Speichern als SVG erfordert die kostenpflichtige Business Edition. Basic und Designer Edition speichern nur .studio3. Diese Seite liest die Datei direkt.",
